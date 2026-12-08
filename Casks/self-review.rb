@@ -1,6 +1,6 @@
 cask "self-review" do
-  version "2.1.4"
-  sha256 "2b9430adeeff6a7e43a745e2b31d0f46174bde41c95f9862f0345900d0961a4d"
+  version "2.2.0"
+  sha256 "ecc6bb70f9daf388e9cb1f9da76c9f856fc7263a5560162dec385d1fee761313"
 
   url "https://github.com/e0ipso/self-review/releases/download/v#{version}/Self.Review-darwin-arm64-#{version}.zip"
   name "Self Review"

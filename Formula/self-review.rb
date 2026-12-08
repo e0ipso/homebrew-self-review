@@ -1,8 +1,8 @@
 class SelfReview < Formula
   desc "GitHub-style PR review UI for local git diffs"
   homepage "https://github.com/e0ipso/self-review"
-  url "https://github.com/e0ipso/self-review/releases/download/v2.1.4/Self.Review-linux-x64-2.1.4.zip"
-  sha256 "248f0bde3e9ae6905f8adda5b491fdea18f18ea8f4ba4fb47e3a775fca706641"
+  url "https://github.com/e0ipso/self-review/releases/download/v2.2.0/Self.Review-linux-x64-2.2.0.zip"
+  sha256 "f4a2b1da9b50cab89046a6b86a38ddfa8f8dbfb40f06ecbf1e96f21fc705b322"
   license "MIT"
 
   depends_on "patchelf" => :build
